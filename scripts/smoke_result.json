@@ -1,0 +1,93 @@
+{
+  "health": {
+    "status": "ok",
+    "mode": "llm",
+    "model": "openai/gpt-oss-120b",
+    "fallbackToMock": true,
+    "enrichPlaces": false
+  },
+  "trips": [
+    {
+      "request": "Istanbul, Türkiye / en",
+      "seconds": 6.8,
+      "generatedBy": "llm:openai/gpt-oss-120b",
+      "days": [
+        {
+          "title": "Arrival and Sultanahmet Highlights",
+          "activities": [
+            "12:30 Sultanahmet Square Walk [culture] $0.0 @ Sultanahmet Square, Istanbul",
+            "13:30 Lunch at Zencefil [food] $25.0 @ Zencefil, Sultanahmet, Istanbul",
+            "15:00 Blue Mosque Visit [culture] $0.0 @ Sultan Ahmet Camii, Sultanahmet, Istanbul",
+            "16:30 Hagia Sophia Tour [culture] $40.0 @ Hagia Sophia, Sultanahmet, Istanbul",
+            "19:30 Dinner at Vegan Istanbul [food] $30.0 @ Vegan Istanbul, Karaköy, Istanbul"
+          ]
+        },
+        {
+          "title": "Palaces, Cisterns and Bosphorus",
+          "activities": [
+            "09:00 Topkapi Palace [culture] $30.0 @ Topkapi Palace, Sultanahmet, Istanbul",
+            "11:30 Basilica Cistern [culture] $20.0 @ Yerebatan Sarnıcı, Sultanahmet, Istanbul",
+            "13:00 Lunch at Vegan Istanbul [food] $30.0 @ Vegan Istanbul, Karaköy, Istanbul",
+            "15:00 Bosphorus Short Cruise [nature] $50.0 @ Eminönü Ferry Dock, Istanbul",
+            "19:30 Dinner at Çiya Sofrası [food] $35.0 @ Çiya Sofrası, Kadıköy, Istanbul"
+          ]
+        },
+        {
+          "title": "Final Morning Shopping and Farewell",
+          "activities": [
+            "09:00 Spice Bazaar Exploration [shopping] $10.0 @ Egyptian Bazaar, Eminönü, Istanbul",
+            "11:00 Brunch at Saray Muhallebicisi [food] $25.0 @ Saray Muhallebicisi, Karaköy, Istanbul",
+            "13:00 Grand Bazaar Visit [culture] $20.0 @ Grand Bazaar, Beyazıt, Istanbul"
+          ]
+        }
+      ],
+      "tips": [
+        "Buy a Istanbulkart for easy access to trams, metros and ferries; it caps daily transport costs.",
+        "Dress modestly for mosque visits: shoulders and knees covered, shoes easy to remove.",
+        "Many restaurants offer vegetarian options; ask for \"sebzeli\" (vegetable) dishes or a mezze platter.",
+        "Book Hagia Sophia and Topkapi tickets online to avoid long queues, especially in winter."
+      ],
+      "estimatedTotal": 575.0
+    },
+    {
+      "request": "Luxor, Egypt / ar",
+      "seconds": 21.6,
+      "generatedBy": "mock",
+      "days": [
+        {
+          "title": "الوصول وتاريخ",
+          "activities": [
+            "09:00 زيارة أشهر معلم أثري [history] $38.0 @ زيارة أشهر معلم أثري, Luxor, Egypt",
+            "12:30 غداء في مطعم محلي مشهور [food] $22.0 @ غداء في مطعم محلي مشهور, Luxor, Egypt",
+            "15:00 مسار مشي لنقطة بانورامية [nature] $8.0 @ مسار مشي لنقطة بانورامية, Luxor, Egypt",
+            "19:30 عشاء بإطلالة مميزة [food] $60.0 @ عشاء بإطلالة مميزة, Luxor, Egypt"
+          ]
+        },
+        {
+          "title": "طبيعة وتاريخ",
+          "activities": [
+            "09:00 مسار مشي لنقطة بانورامية [nature] $8.0 @ مسار مشي لنقطة بانورامية, Luxor, Egypt",
+            "12:30 غداء في مطعم محلي مشهور [food] $22.0 @ غداء في مطعم محلي مشهور, Luxor, Egypt",
+            "15:00 الحي التراثي [history] $8.0 @ الحي التراثي, Luxor, Egypt",
+            "19:30 سوق ليلي [nightlife] $30.0 @ سوق ليلي, Luxor, Egypt"
+          ]
+        },
+        {
+          "title": "تاريخ والمغادرة",
+          "activities": [
+            "09:00 الحي التراثي [history] $8.0 @ الحي التراثي, Luxor, Egypt",
+            "12:30 غداء في مطعم محلي مشهور [food] $22.0 @ غداء في مطعم محلي مشهور, Luxor, Egypt",
+            "15:00 حديقة المدينة [nature] $0.0 @ حديقة المدينة, Luxor, Egypt",
+            "19:30 عشاء بإطلالة مميزة [food] $60.0 @ عشاء بإطلالة مميزة, Luxor, Egypt"
+          ]
+        }
+      ],
+      "tips": [
+        "احجز أهم الأماكن في Luxor, Egypt أونلاين مسبقاً لتتجنب الطوابير.",
+        "احتفظ بنسخة ورقية ونسخة على هاتفك من جواز السفر والحجوزات.",
+        "حمّل الخرائط بدون إنترنت قبل السفر لتتنقل بسهولة."
+      ],
+      "estimatedTotal": 386.0
+    }
+  ]
+}
