@@ -17,9 +17,9 @@ React frontend ──► NestJS backend ──► AI service (this) ──► LL
 5. Returns a `Trip` in exactly the shape the frontend expects (`src/types.ts`).
 6. If there is no API key or the AI fails, it uses the **offline planner** (`app/mock_planner.py`) so the demo never breaks.
 
-## تشغيل (Run)
+## Run
 
-**Windows:** دبل كليك على `start-ai.bat` — بيعمل venv ويسطب المكتبات أول مرة ويشغّل السيرفر.
+**Windows:** double-click `start-ai.bat` — it creates the venv, installs packages the first time, and starts the server.
 
 Manually:
 ```bash
@@ -32,7 +32,7 @@ uvicorn app.main:app --reload --port 8000
 
 Open **http://localhost:8000/docs** to try the API from the browser (Swagger UI).
 
-## تفعيل الذكاء الاصطناعي الحقيقي (free)
+## Enable the real AI (free)
 
 1. Create a free key at **https://console.groq.com/keys**
 2. Put it in `.env`:  `LLM_API_KEY=gsk_...`
@@ -88,3 +88,8 @@ app/
   config.py        Settings from .env
 tests/             pytest tests
 ```
+
+## Related repositories
+
+- Frontend: [ai-travel-planner-frontend](https://github.com/Eng-AbdelrahmanAhmedKodous/ai-travel-planner-frontend)
+- ML model API: [travel-ml-project](https://github.com/Eng-AbdelrahmanAhmedKodous/travel-ml-project)
